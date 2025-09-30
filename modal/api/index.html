@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="app.css">
+    <title>Document</title>
+</head>
+<body class="bg-slate-950 text-yellow-600 ">
+    <h2 class="text-5xl font-extrabold text-center p-5 text-yellow-700 ">API basics</h2>
+ <div>
+     <div class="px-5 py-10 flex gap-4">
+        <button id="Btn" class="border border-solid border-yellow-600 px-4 py-5 rounded-full hover:cursor-pointer hover:text-white" >previous page</button>
+        <button id="nextBtn" class="border border-solid border-yellow-600 px-8 py-5 rounded-full hover:cursor-pointer hover:text-white" >next page</button>
+        
+           <div class="search flex justify-end "> <input type="text" id="search-input" placeholder="search movies" class=".search-input">
+            <button >search</button>
+           </div>
+      </div>
+     
+
+ </div>
+ 
+      
+
+    <div class="container flex gap-10 flex-wrap justify-center "></div>
+
+
+   
+    <script src="./index.js"></script>
+</body>
+</html>
